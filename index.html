@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>123Greetings - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/shared.css" />
+  <link rel="stylesheet" href="styles/index.css" />
+</head>
+<body class="home-page">
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="#" class="brand">
+        <img src="./assets/123greet-logo.png" alt="123Greetings" class="brand__logo" />
+      </a>
+
+      <nav class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="categories.html" class="nav__link">Categories</a>
+        <a href="trending.html" class="nav__link">Trending</a>
+        <a href="events.html" class="nav__link">Reminders</a>
+        <a href="tracker.html" class="nav__link">Tracker</a>
+        <a href="chatbot.html" class="nav__link nav__link--ai">✦ AI Assistant</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="login.html" class="nav__action nav__action--ghost">Log in</a>
+        <a href="signup.html" class="nav__action">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- PAGE -->
+  <main class="page">
+    <section class="home-hero">
+      <div class="home-hero__copy">
+        <div class="home-hero__visual-wrap">
+          <img class="home-hero__visual" src="assets/homepagegif.gif" alt="Preview collage of greeting card styles" />
+        </div>
+        <p class="home-hero__eyebrow">Greeting Card Studio</p>
+        <h1 class="home-hero__title">Create Meaningful Digital Greetings in Minutes</h1>
+        <p class="home-hero__subtitle">
+          Browse curated templates, explore popular picks, and personalize your card with confidence.
+        </p>
+        <div class="home-hero__actions">
+          <a href="#designs" class="btn-primary home-hero__btn">Browse templates</a>
+          <a href="signup.html" class="btn-secondary home-hero__btn">Create an account</a>
+        </div>
+      </div>
+      <article class="home-hero__reminder card">
+        <div class="home-reminder-head">
+          <p class="home-chip">Event Calendar &amp; Reminders</p>
+          <a href="events.html" class="home-reminder-more">More</a>
+        </div>
+        <h2 class="benefits__title home-reminder-title">Upcoming Events</h2>
+        <ul class="home-events-list">
+          <li>
+            <div class="home-event-date"><span>Mar</span><strong>20</strong></div>
+            <div class="home-event-text">
+              <h3>Nowruz</h3>
+              <p>It's Nowruz! The time to make new beginnings, realize dreams and reach new milestones.</p>
+            </div>
+          </li>
+          <li>
+            <div class="home-event-date"><span>Mar</span><strong>20</strong></div>
+            <div class="home-event-text">
+              <h3>Spring (Mar 20 - Jun 21)</h3>
+              <p>Spring has sprung! As the buds bloom, birds return and sunny days get brighter.</p>
+            </div>
+          </li>
+          <li>
+            <div class="home-event-date"><span>Apr</span><strong>1</strong></div>
+            <div class="home-event-text">
+              <h3>Passover (Apr 1 - 9)</h3>
+              <p>It's Passover! Time to read haggadah, enjoy a warm seder and celebrate with family.</p>
+            </div>
+          </li>
+          <li>
+            <div class="home-event-date"><span>Apr</span><strong>1</strong></div>
+            <div class="home-event-text">
+              <h3>April Fools' Day</h3>
+              <p>It's April Fools' Day! It's time to be the best trickster and share fun pranks.</p>
+            </div>
+          </li>
+          <li>
+            <div class="home-event-date"><span>Apr</span><strong>5</strong></div>
+            <div class="home-event-text">
+              <h3>Easter</h3>
+              <p>It's Easter! Time again to send your loved ones warm and cute Easter greetings.</p>
+            </div>
+          </li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="home-tools card" aria-label="Categorization and Search">
+      <div class="home-tools__search">
+        <label class="label" for="homeSearch">Search cards</label>
+        <input id="homeSearch" class="input" type="text" placeholder="Try birthday, thank you, floral, elegant" />
+      </div>
+      <div class="home-tools__chips" aria-label="Popular categories">
+        <button class="home-category" type="button">Birthday</button>
+        <button class="home-category" type="button">Thank You</button>
+        <button class="home-category" type="button">Anniversary</button>
+        <button class="home-category" type="button">Get Well</button>
+        <button class="home-category" type="button">Congrats</button>
+      </div>
+    </section>
+
+    <section class="home-trending card" aria-labelledby="trendingTitle">
+      <div class="home-section-head">
+        <h2 id="trendingTitle" class="benefits__title">Trending &amp; Popular Feed</h2>
+        <p class="muted"><a href="trending.html">Open full feed</a></p>
+      </div>
+      <div class="trending-strip">
+        <article class="trend-pill">
+          <strong>Birthday Spark</strong>
+          <span>4.8k sends</span>
+        </article>
+        <article class="trend-pill">
+          <strong>Floral Thanks</strong>
+          <span>3.9k sends</span>
+        </article>
+        <article class="trend-pill">
+          <strong>Warm Wishes</strong>
+          <span>3.2k sends</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="designs" class="home-designs" aria-labelledby="designsTitle">
+      <div class="home-section-head">
+        <h2 id="designsTitle" class="personalization__title">Choose a Card Design</h2>
+        <p class="personalization__subtitle">Select a template to start personalizing your card.</p>
+      </div>
+
+      <div class="design-grid">
+        <article class="design-card">
+          <img class="design-card__image" src="assets/pink-floral.jpg" alt="Blossom Glow card preview" />
+          <div class="design-card__preview ecard ecard--blossom">
+            <p class="ecard__occasion">Birthday wishes</p>
+            <h3 class="ecard__heading">Blossom Glow</h3>
+          </div>
+          <a class="btn-primary design-pick" href="personalization.html?theme=blossom&amp;occasion=Birthday">Personalize this template</a>
+        </article>
+
+        <article class="design-card">
+          <img class="design-card__image" src="assets/blue-pink-glitter.jpg" alt="Sunrise Pop card preview" />
+          <div class="design-card__preview ecard ecard--sunrise">
+            <p class="ecard__occasion">Anniversary cheer</p>
+            <h3 class="ecard__heading">Sunrise Pop</h3>
+          </div>
+          <a class="btn-primary design-pick" href="personalization.html?theme=sunrise&amp;occasion=Anniversary">Personalize this template</a>
+        </article>
+
+        <article class="design-card">
+          <img class="design-card__image" src="assets/green-floral.jpg" alt="Mint Breeze card preview" />
+          <div class="design-card__preview ecard ecard--mint">
+            <p class="ecard__occasion">Thank you note</p>
+            <h3 class="ecard__heading">Mint Breeze</h3>
+          </div>
+          <a class="btn-primary design-pick" href="personalization.html?theme=mint&amp;occasion=Thank%20You">Personalize this template</a>
+        </article>
+
+        <article class="design-card">
+          <img class="design-card__image" src="assets/glitter.jpg" alt="Night Spark card preview" />
+          <div class="design-card__preview ecard ecard--night">
+            <p class="ecard__occasion">Congratulations</p>
+            <h3 class="ecard__heading">Night Spark</h3>
+          </div>
+          <a class="btn-primary design-pick" href="personalization.html?theme=night&amp;occasion=Congratulations">Personalize this template</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>

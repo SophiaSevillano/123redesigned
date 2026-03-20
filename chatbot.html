@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>123Greetings - AI Assistant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/shared.css" />
+  <link rel="stylesheet" href="styles/chatbot.css" />
+</head>
+<body class="chatbot-page">
+  <header class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="brand">
+        <img src="./assets/123greet-logo.png" alt="123Greetings" class="brand__logo" />
+      </a>
+
+      <nav class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="categories.html" class="nav__link">Categories</a>
+        <a href="trending.html" class="nav__link">Trending</a>
+        <a href="events.html" class="nav__link">Reminders</a>
+        <a href="tracker.html" class="nav__link">Tracker</a>
+        <a href="chatbot.html" class="nav__link nav__link--ai">✦ AI Assistant</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="login.html" class="nav__action nav__action--ghost">Log in</a>
+        <a href="signup.html" class="nav__action">Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="chatbot-main">
+    <section class="chatbot-intro card" aria-labelledby="assistantTitle">
+      <p class="assistant-chip">Chatbot AI</p>
+      <h1 id="assistantTitle" class="assistant-title">Generate Design Ideas & Get Quick Help</h1>
+      <p class="assistant-subtitle">Describe the occasion and mood, and the assistant will suggest card styles, message tone, and useful next steps.</p>
+      <div class="assistant-kpis" aria-label="Assistant capabilities">
+        <article>
+          <strong>Design Suggestions</strong>
+          <span>Birthday, romantic, holiday & more</span>
+        </article>
+        <article>
+          <strong>FAQ Support</strong>
+          <span>Sending, editing, and scheduling cards</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="assistant-notes card" aria-label="Quick help notes">
+      <h2>Quick examples</h2>
+      <ul>
+        <li>"I need a soft pastel birthday card for my mom."</li>
+        <li>"How can I edit stickers and text layers?"</li>
+        <li>"Can I schedule a card to send tomorrow at 9 AM?"</li>
+      </ul>
+    </section>
+  </main>
+
+  <button class="chatbot-fab" id="chatbotFab" type="button" aria-label="Open AI Assistant" aria-expanded="false">
+    ✦
+  </button>
+
+  <section class="chatbot-window" id="chatbotWindow" aria-label="AI chat window" hidden>
+    <header class="chatbot-window__header">
+      <div>
+        <p class="chatbot-window__title">123Greetings AI Assistant</p>
+        <p class="chatbot-window__subtitle">Design ideas + FAQs</p>
+      </div>
+      <button class="chatbot-window__close" id="chatbotClose" type="button" aria-label="Close chat">×</button>
+    </header>
+
+    <div class="chatbot-window__quick" role="group" aria-label="Quick suggestions">
+      <button class="quick-chip" type="button" data-prompt="Birthday Ideas">Birthday Ideas</button>
+      <button class="quick-chip" type="button" data-prompt="Help Me Design">Help Me Design</button>
+      <button class="quick-chip" type="button" data-prompt="FAQs">FAQs</button>
+    </div>
+
+    <div class="chatbot-window__messages" id="chatMessages" aria-live="polite"></div>
+
+    <form class="chatbot-window__composer" id="chatForm">
+      <label class="sr-only" for="chatInput">Ask the assistant</label>
+      <input id="chatInput" type="text" placeholder="Ask for card ideas or FAQs..." autocomplete="off" />
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script src="scripts/chatbot.js"></script>
+</body>
+</html>
